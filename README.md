@@ -4,11 +4,11 @@ Oyunlar için ücretsiz ve sınırsız **anlık ekran çevirisi**, **Türkçe du
 
 ## İndir
 
-En son sürüm: **[Releases](../../releases/latest)** sayfasından `GameLens_Kurulum_<sürüm>.exe` dosyasını indirip çalıştırın.
-Yönetici izni gerekmez.
+**İlk kurulum:** [GameLens indirme sayfasından](https://gamelens.rf.gd/indir/) kurulum EXE’sini indirip çalıştırın. Kurulum aracı en son sürümü otomatik indirir. Yönetici izni gerekmez.
 
-Kurulu GameLens yeni sürümü kendisi bulur: sol menüdeki **Güncelleme** sayfasından sürüm notlarını görüp tek tıkla kurabilirsiniz.
-Ayarlarınız, oyun profilleriniz ve çevirileriniz güncellemede korunur.
+**Güncelleme:** GameLens zaten kuruluysa sol menüdeki **Güncelleme** sayfasından sürüm notlarını görüntüleyip yeni sürümü tek tıkla kurabilirsiniz. Ayarlarınız, oyun profilleriniz ve çevirileriniz güncellemede korunur.
+
+**GitHub:** Sürüm ZIP dosyaları ve sürüm notları [Releases](../../releases/latest) sayfasında yer alır.
 
 ## Neler yapar
 
@@ -19,10 +19,8 @@ Ayarlarınız, oyun profilleriniz ve çevirileriniz güncellemede korunur.
 
 ## Eklentiler
 
-İsteğe bağlı parçalar (ör. ekran kartı hızlandırması) **[GameLens-Eklentiler](../../../GameLens-Eklentiler)** deposundadır;
-GameLens'in **Eklentiler** sayfasından indirilir.
+İsteğe bağlı parçalar (ör. ekran kartı hızlandırması) **[GameLens-Eklentiler](../../../GameLens-Eklentiler)** deposundadır. Bu eklentileri GameLens’in **Eklentiler** sayfasından indirebilirsiniz.
 
 ## Not
 
-Bu depo yalnızca sürüm dosyalarını barındırır. Çevrimiçi oyunlarda oyun dosyalarını değiştiren özellikleri (Türkçe yama)
-kullanmayın; yalnızca tek oyunculu modda kullanın.
+Bu depo yalnızca sürüm dosyalarını barındırır. Oyun dosyalarını değiştiren özellikleri (ör. Türkçe yama) yalnızca tek oyunculu modda kullanın.
